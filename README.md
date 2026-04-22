@@ -30,9 +30,4 @@ Si vous voyez cette erreur a la connexion, il faut activer Email/Password dans F
 4. Activer Email/Password
 5. Verifier que le projet Firebase correspond bien aux cles dans [src/services/firebaseService.js](src/services/firebaseService.js)
 
-## Comptes de test
 
-- Admin: email contenant le mot admin
-- User: tout autre email
-
-Le role est derive de l email dans l application.
