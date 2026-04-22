@@ -1,0 +1,47 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "designation": "Ordinateur",
+      "prix_unitaire": 5000,
+      "categorie_id": 1
+    },
+    {
+      "id": "2",
+      "designation": "Maintenance annuelle",
+      "prix_unitaire": 1500,
+      "categorie_id": 2
+    },
+    {
+      "id": "3",
+      "designation": "Formation React",
+      "prix_unitaire": 3000,
+      "categorie_id": 3
+    },
+    {
+      "id": "956c",
+      "designation": "soutien",
+      "prix_unitaire": 25500,
+      "categorie_id": 3
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "nom": "Informatique"
+    },
+    {
+      "id": "2",
+      "nom": "Services"
+    },
+    {
+      "id": "3",
+      "nom": "Formation"
+    }
+  ],
+  "settings": {
+    "companyName": "Entreprise Demo SARL",
+    "defaultTaxRate": 20,
+    "currency": "MAD"
+  }
+}
